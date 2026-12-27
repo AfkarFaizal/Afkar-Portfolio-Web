@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic document setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Sign In | Mohomad Afkar</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Metadata (keep private admin page out of search engines) -->
+  <meta name="description" content="Administrator sign in for the portfolio progress dashboard.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07080c">
+
+  <!-- Early theme initialization (prevents dark/light flash) -->
+  <script src="js/theme-init.js"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body class="dashboard-page">
+  <!-- Minimal header with home link and theme toggle -->
+  <header class="dashboard-nav">
+    <a class="logo" href="/">MA<span>.</span></a>
+    <button
+      class="theme-toggle"
+      type="button"
+      aria-label="Switch theme"
+      title="Switch theme"
+    >
+      <span class="theme-icon" aria-hidden="true">☀</span>
+    </button>
+  </header>
+
+  <!-- Centered admin sign-in card -->
+  <main class="auth-shell">
+    <section class="auth-card" aria-labelledby="auth-heading">
+      <p class="mini-title">Administrator access</p>
+      <h1 id="auth-heading">Welcome <span>back.</span></h1>
+      <p class="auth-intro">
+        Sign in to manage portfolio tasks and review incoming contact messages.
+      </p>
+
+      <!-- Sign-in form (handled by js/admin.js -> POST /api/auth/login) -->
+      <form id="auth-form">
+        <label for="auth-email">
+          Email
+          <input
+            id="auth-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            maxlength="254"
+            required
+          >
+        </label>
+
+        <label for="auth-password">
+          Password
+          <input
+            id="auth-password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            minlength="10"
+            maxlength="72"
+            required
+          >
+        </label>
+
+        <button class="btn primary auth-submit" type="submit">
+          Sign in <span aria-hidden="true">↗</span>
+        </button>
+
+        <!-- Live feedback area for loading / error messages -->
+        <p class="auth-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <!-- Navigation back to the public portfolio -->
+      <a class="back-link" href="/">← Back to portfolio</a>
+    </section>
+  </main>
+
+  <!-- Admin sign-in logic -->
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* Design tokens — single source of truth for dark & light themes (WCAG AA contrast) */
+
+:root {
+  --bg: #07080c;
+  --surface: #0e1118;
+  --surface-2: #151924;
+  --surface-glass: rgba(14, 17, 24, 0.84);
+  --nav-scrolled: rgba(7, 8, 12, 0.86);
+  --text: #f4f5f7;
+  --muted: #a6adbd;
+  --muted-strong: #cdd3e0;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  --accent: #a8ff3e;
+  --accent-fill: #a8ff3e;
+  --accent-on-fill: #080a07;
+  --accent-soft: rgba(168, 255, 62, 0.12);
+  --accent-2: #7cc0ff;
+  --danger: #ff948f;
+  --danger-soft: rgba(255, 148, 143, 0.14);
+  --shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.28);
+  --max: 1180px;
+  --nav-height: 76px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #f5f7f2;
+  --surface: #ffffff;
+  --surface-2: #e9eee3;
+  --surface-glass: rgba(255, 255, 255, 0.92);
+  --nav-scrolled: rgba(245, 247, 242, 0.9);
+  --text: #111510;
+  --muted: #4b5546;
+  --muted-strong: #2c3328;
+  --line: rgba(17, 21, 16, 0.14);
+  --line-strong: rgba(17, 21, 16, 0.28);
+  --accent: #3d6b00;
+  --accent-fill: #3d6b00;
+  --accent-on-fill: #ffffff;
+  --accent-soft: rgba(61, 107, 0, 0.1);
+  --accent-2: #165e9e;
+  --danger: #b42318;
+  --danger-soft: rgba(180, 35, 24, 0.1);
+  --shadow: 0 20px 50px rgba(17, 21, 16, 0.1);
+  --shadow-soft: 0 8px 24px rgba(17, 21, 16, 0.08);
+  color-scheme: light;
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic document setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | Mohomad Afkar</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Metadata (keep private dashboard out of search engines) -->
+  <meta name="description" content="Private portfolio administrator progress dashboard and message inbox.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07080c">
+
+  <!-- Early theme initialization (prevents dark/light flash) -->
+  <script src="js/theme-init.js"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body class="dashboard-page">
+  <!-- Sticky dashboard header -->
+  <header class="dashboard-nav">
+    <a class="logo" href="/">MA<span>.</span></a>
+
+    <div class="dashboard-user">
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Switch theme"
+        title="Switch theme"
+      >
+        <span class="theme-icon" aria-hidden="true">☀</span>
+      </button>
+      <span class="user-badge" id="user-badge"></span>
+      <button class="btn ghost" id="logout-button" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <!-- Main dashboard content -->
+  <main class="dashboard-main">
+    <!-- Page heading -->
+    <section class="dashboard-heading">
+      <div>
+        <p class="mini-title">Administrator dashboard</p>
+        <h1>Project <span>progress.</span></h1>
+        <p class="dashboard-subtitle">
+          Plan tasks, track milestones, and review contact messages.
+        </p>
+      </div>
+      <a class="back-link" href="/">← View portfolio</a>
+    </section>
+
+    <!-- Task progress KPI cards -->
+    <section class="progress-summary" aria-label="Progress summary">
+      <article class="summary-card">
+        <span>All tasks</span>
+        <strong id="total-count">0</strong>
+        <small>On your project board</small>
+      </article>
+
+      <article class="summary-card">
+        <span>In progress</span>
+        <strong id="active-count">0</strong>
+        <small>Currently being worked on</small>
+      </article>
+
+      <article class="summary-card">
+        <span>Completed</span>
+        <strong id="done-count">0</strong>
+        <small>Marked as done</small>
+      </article>
+
+      <article class="summary-card progress-card">
+        <div>
+          <span>Overall progress</span>
+          <strong id="progress-value">0%</strong>
+        </div>
+        <div class="progress-track">
+          <span id="progress-bar"></span>
+        </div>
+        <small>Completed tasks / all tasks</small>
+      </article>
+    </section>
+
+    <!-- Two-column workspace: task board + inbox on the left, editor on the right -->
+    <section class="workspace-grid">
+      <!-- Primary panels column -->
+      <div class="main-panels">
+        <!-- Task board panel -->
+        <section class="board-panel" aria-labelledby="board-heading">
+          <div class="panel-heading">
+            <div>
+              <p class="mini-title">Work in motion</p>
+              <h2 id="board-heading">Project task board</h2>
+            </div>
+
+            <label class="filter-label" for="task-filter">
+              Filter
+              <select id="task-filter">
+                <option value="ALL">All tasks</option>
+                <option value="TODO">To do</option>
+                <option value="IN_PROGRESS">In progress</option>
+                <option value="DONE">Done</option>
+              </select>
+            </label>
+          </div>
+
+          <p class="dashboard-status" id="dashboard-status" role="status" aria-live="polite"></p>
+          <div class="task-list" id="task-list"></div>
+        </section>
+
+        <!-- Contact messages inbox panel -->
+        <section class="board-panel inbox-panel" aria-labelledby="inbox-heading">
+          <div class="panel-heading">
+            <div>
+              <p class="mini-title">Portfolio contact form</p>
+              <h2 id="inbox-heading">Messages inbox</h2>
+            </div>
+            <span class="inbox-count" id="messages-count">0</span>
+          </div>
+
+          <div class="task-list" id="messages-list"></div>
+        </section>
+      </div>
+
+      <!-- Sidebar: create / edit task form -->
+      <aside class="side-panels">
+        <section class="panel task-editor" aria-labelledby="task-form-title">
+          <p class="mini-title">Keep moving</p>
+          <h2 id="task-form-title">Add a task</h2>
+
+          <form id="task-form">
+            <!-- Hidden ID populated when editing an existing task -->
+            <input type="hidden" name="id">
+
+            <label for="task-title">
+              Task title
+              <input
+                id="task-title"
+                name="title"
+                maxlength="120"
+                placeholder="What needs doing?"
+                required
+              >
+            </label>
+
+            <label for="task-description">
+              Details
+              <textarea
+                id="task-description"
+                name="description"
+                maxlength="2000"
+                rows="3"
+                placeholder="Add a little context"
+              ></textarea>
+            </label>
+
+            <div class="compact-fields">
+              <label for="task-status">
+                Status
+                <select id="task-status" name="status">
+                  <option value="TODO">To do</option>
+                  <option value="IN_PROGRESS">In progress</option>
+                  <option value="DONE">Done</option>
+                </select>
+              </label>
+
+              <label for="task-priority">
+                Priority
+                <select id="task-priority" name="priority">
+                  <option value="LOW">Low</option>
+                  <option value="MEDIUM" selected>Medium</option>
+                  <option value="HIGH">High</option>
+                </select>
+              </label>
+            </div>
+
+            <label for="task-due">
+              Due date
+              <input id="task-due" name="dueDate" type="date">
+            </label>
+
+            <div class="form-actions">
+              <button class="btn primary" type="submit">
+                Save task <span aria-hidden="true">↗</span>
+              </button>
+              <button class="btn ghost" id="clear-task" type="button">Clear</button>
+            </div>
+          </form>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Dashboard logic (tasks CRUD + contact inbox) -->
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="g1" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#a8ff3e" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#72b7ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#07080c"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <text x="90" y="130" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="34" letter-spacing="-1" fill="#f4f5f7">MA<tspan fill="#a8ff3e">.</tspan></text>
+  <text x="90" y="290" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="88" letter-spacing="-3" fill="#f4f5f7">Mohomad</text>
+  <text x="90" y="382" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="88" letter-spacing="-3" fill="#a8ff3e">Afkar</text>
+  <text x="90" y="452" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="30" fill="#d0d4df">Full-Stack Developer · IT Undergraduate · UI/UX</text>
+  <rect x="90" y="498" width="160" height="40" rx="20" fill="#12151d" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="170" y="524" text-anchor="middle" font-family="monospace" font-size="16" fill="#a8ff3e">Java · Spring</text>
+  <rect x="266" y="498" width="110" height="40" rx="20" fill="#12151d" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="321" y="524" text-anchor="middle" font-family="monospace" font-size="16" fill="#72b7ff">React</text>
+  <rect x="392" y="498" width="140" height="40" rx="20" fill="#12151d" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="462" y="524" text-anchor="middle" font-family="monospace" font-size="16" fill="#f4f5f7">MongoDB</text>
+  <rect x="780" y="130" width="330" height="370" rx="22" fill="#0d1017" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="818" cy="166" r="6" fill="#ff6b6b" opacity="0.8"/>
+  <circle cx="838" cy="166" r="6" fill="#ffd166" opacity="0.8"/>
+  <circle cx="858" cy="166" r="6" fill="#a8ff3e" opacity="0.8"/>
+  <rect x="814" y="200" width="262" height="120" rx="12" fill="#121722" stroke="#a8ff3e" stroke-opacity="0.25"/>
+  <text x="945" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="56" fill="#f4f5f7">MA</text>
+  <text x="816" y="366" font-family="monospace" font-size="16" fill="#a8ff3e">const <tspan fill="#f4f5f7">engineer = {</tspan></text>
+  <text x="836" y="396" font-family="monospace" font-size="16" fill="#9ea6b8">focus: <tspan fill="#72b7ff">"full-stack"</tspan>,</text>
+  <text x="836" y="426" font-family="monospace" font-size="16" fill="#9ea6b8">craft: <tspan fill="#72b7ff">"clean UX"</tspan></text>
+  <text x="816" y="456" font-family="monospace" font-size="16" fill="#f4f5f7">};</text>
+</svg>

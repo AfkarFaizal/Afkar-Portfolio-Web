@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic document setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohomad Afkar | Full-Stack Developer &amp; UI/UX Designer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- SEO metadata -->
+  <meta name="description" content="Mohomad Afkar — Full-Stack Developer, IT Undergraduate &amp; UI/UX Designer building fast, accessible Spring Boot, React, and MongoDB applications.">
+  <meta name="author" content="Mohomad Afkar">
+  <meta name="theme-color" content="#07080c">
+
+  <!-- Open Graph / Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohomad Afkar | Full-Stack Developer &amp; UI/UX Designer">
+  <meta property="og:description" content="Clean, modern, accessible web applications built with Java, Spring Boot, React, and MongoDB.">
+  <meta property="og:image" content="assets/images/og-preview.svg">
+
+  <!-- Twitter Card preview -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohomad Afkar | Full-Stack Developer &amp; UI/UX Designer">
+  <meta name="twitter:description" content="Clean, modern, accessible web applications built with Java, Spring Boot, React, and MongoDB.">
+  <meta name="twitter:image" content="assets/images/og-preview.svg">
+
+  <!-- Early theme initialization (prevents dark/light flash) -->
+  <script src="js/theme-init.js"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- Accessibility skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Decorative background effects (hidden from screen readers) -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Site header & navigation (rendered by js/components/Navbar.js) -->
+  <header class="navbar" role="banner"></header>
+
+  <!-- Main page sections (populated from js/data/portfolioData.js via js/app.js) -->
+  <main id="main-content" tabindex="-1">
+    <!-- Hero / Introduction -->
+    <section id="home" class="hero section" aria-label="Introduction"></section>
+
+    <!-- About & core pillars -->
+    <section id="about" class="section about" aria-labelledby="about-heading"></section>
+
+    <!-- Technical skills grouped by category -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading"></section>
+
+    <!-- Filterable projects showcase & detail modal -->
+    <section id="projects" class="section projects" aria-labelledby="projects-heading"></section>
+
+    <!-- Experience & education timeline -->
+    <section id="experience" class="section journey" aria-labelledby="experience-heading"></section>
+
+    <!-- Contact form, copy-email button & social links -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading"></section>
+  </main>
+
+  <!-- Site footer (rendered by js/components/Footer.js) -->
+  <footer class="site-footer" aria-label="Site footer"></footer>
+
+  <!-- Main application module -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

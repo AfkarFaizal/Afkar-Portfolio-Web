@@ -1,0 +1,261 @@
+/* Consolidated responsive breakpoints (320px+, 768px+, 1280px+), print & reduced motion */
+
+@media (max-width: 1100px) {
+  .toolbox-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured-project {
+    grid-column: span 2;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    padding: 14px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open a {
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+  }
+
+  .nav-links.open a:hover,
+  .nav-links.open a.active {
+    background: var(--surface-2);
+  }
+
+  .nav-links.open a.active::after {
+    display: none;
+  }
+
+  .menu-btn {
+    display: flex;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: calc(var(--nav-height) + 32px);
+    gap: 32px;
+  }
+
+  .hero-visual {
+    height: 360px;
+    order: -1;
+  }
+
+  .ring-a {
+    width: 280px;
+    height: 280px;
+  }
+
+  .ring-b {
+    width: 330px;
+    height: 330px;
+  }
+
+  .profile-card {
+    width: min(290px, 100%);
+  }
+
+  .avatar {
+    height: 124px;
+    font-size: 58px;
+  }
+
+  .float-tag {
+    display: none;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  .about-grid,
+  .journey-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .project-list {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-project {
+    grid-column: auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .featured-project .project-visual {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+  }
+
+  .section {
+    padding: 80px 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .toolbox-grid,
+  .resume-skills-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .admin-trigger {
+    display: none;
+  }
+
+  .nav-links.open::after {
+    content: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar {
+    width: calc(100% - 16px);
+    padding: 0 12px;
+  }
+
+  .section {
+    padding: 64px 16px;
+  }
+
+  .hero-visual {
+    height: 320px;
+  }
+
+  .ring-a {
+    width: 240px;
+    height: 240px;
+  }
+
+  .ring-b {
+    width: 280px;
+    height: 280px;
+  }
+
+  .profile-card {
+    padding: 16px;
+  }
+
+  .avatar {
+    height: 100px;
+    margin: 14px 0;
+    font-size: 48px;
+  }
+
+  .code-lines {
+    font-size: 11px;
+  }
+
+  .quick-stats {
+    gap: 18px 24px;
+  }
+
+  .quick-stats dd {
+    font-size: 24px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .project-info {
+    padding: 20px;
+  }
+
+  .contact-form {
+    padding: 16px;
+  }
+}
+
+@media print {
+  .no-print,
+  .noise,
+  .cursor-glow {
+    display: none !important;
+  }
+
+  body,
+  .resume-page {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .resume-shell {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #ffffff;
+    box-shadow: none;
+    max-width: 100%;
+  }
+
+  .resume-role,
+  .resume-section h2 {
+    color: #1a4700 !important;
+  }
+
+  .resume-section p,
+  .resume-item ul,
+  .resume-meta,
+  .resume-org {
+    color: #222222 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .cursor-glow {
+    display: none !important;
+  }
+}

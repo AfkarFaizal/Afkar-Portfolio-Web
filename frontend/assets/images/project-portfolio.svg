@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="pf-bg" cx="24%" cy="76%" r="76%">
+      <stop offset="0%" stop-color="#22352a"/>
+      <stop offset="48%" stop-color="#0d1118"/>
+      <stop offset="100%" stop-color="#080a0f"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#pf-bg)"/>
+  <circle cx="640" cy="110" r="140" fill="#a8ff3e" opacity="0.1"/>
+  <g transform="translate(105, 68)">
+    <rect width="590" height="364" rx="16" fill="#0d1016" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1.5"/>
+    <rect width="590" height="48" rx="16" fill="#131720"/>
+    <rect y="34" width="590" height="14" fill="#131720"/>
+    <text x="26" y="30" font-family="system-ui, sans-serif" font-weight="800" font-size="18" fill="#f4f5f7">MA<tspan fill="#a8ff3e">.</tspan></text>
+    <text x="80" y="29" font-family="monospace" font-size="11" fill="#8f98ab">Admin Progress Dashboard · RBAC + CSRF</text>
+    <!-- Summary cards -->
+    <rect x="26" y="68" width="126" height="68" rx="10" fill="#141821" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="40" y="92" font-family="monospace" font-size="9" fill="#8f98ab">TOTAL</text>
+    <text x="40" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="24" fill="#f4f5f7">14</text>
+    <rect x="164" y="68" width="126" height="68" rx="10" fill="#141821" stroke="#72b7ff" stroke-opacity="0.25"/>
+    <text x="178" y="92" font-family="monospace" font-size="9" fill="#8f98ab">ACTIVE</text>
+    <text x="178" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="24" fill="#72b7ff">04</text>
+    <rect x="302" y="68" width="126" height="68" rx="10" fill="#141821" stroke="#a8ff3e" stroke-opacity="0.25"/>
+    <text x="316" y="92" font-family="monospace" font-size="9" fill="#8f98ab">DONE</text>
+    <text x="316" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="24" fill="#a8ff3e">09</text>
+    <rect x="440" y="68" width="124" height="68" rx="10" fill="#141821" stroke="#a8ff3e" stroke-opacity="0.35"/>
+    <text x="454" y="92" font-family="monospace" font-size="9" fill="#8f98ab">PROGRESS</text>
+    <text x="454" y="114" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#a8ff3e">64%</text>
+    <rect x="454" y="122" width="96" height="5" rx="3" fill="#222733"/>
+    <rect x="454" y="122" width="61" height="5" rx="3" fill="#a8ff3e"/>
+    <!-- Task rows -->
+    <rect x="26" y="156" width="538" height="54" rx="9" fill="#12161f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="44" y="182" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#f4f5f7">Spring Security Session + CSRF Protection</text>
+    <text x="44" y="198" font-family="monospace" font-size="9" fill="#8f98ab">BCrypt hashing · HttpOnly SameSite=Lax cookies</text>
+    <rect x="488" y="173" width="60" height="20" rx="10" fill="#a8ff3e" fill-opacity="0.16"/>
+    <text x="518" y="186" text-anchor="middle" font-family="monospace" font-size="9" fill="#a8ff3e">DONE</text>
+
+    <rect x="26" y="222" width="538" height="54" rx="9" fill="#12161f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="44" y="248" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#f4f5f7">Sanitized Contact Form API &amp; Inbox</text>
+    <text x="44" y="264" font-family="monospace" font-size="9" fill="#8f98ab">Validation · Honeypot · Rate limiting</text>
+    <rect x="470" y="239" width="78" height="20" rx="10" fill="#72b7ff" fill-opacity="0.16"/>
+    <text x="509" y="252" text-anchor="middle" font-family="monospace" font-size="9" fill="#72b7ff">IN PROGRESS</text>
+
+    <rect x="26" y="288" width="538" height="54" rx="9" fill="#12161f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="44" y="314" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#f4f5f7">WCAG AA Theme System &amp; Project Modals</text>
+    <text x="44" y="330" font-family="monospace" font-size="9" fill="#8f98ab">Dark/Light persistence · Reduced motion support</text>
+    <rect x="488" y="305" width="60" height="20" rx="10" fill="#a8ff3e" fill-opacity="0.16"/>
+    <text x="518" y="318" text-anchor="middle" font-family="monospace" font-size="9" fill="#a8ff3e">DONE</text>
+  </g>
+</svg>

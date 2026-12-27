@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="rl-bg" cx="28%" cy="24%" r="72%">
+      <stop offset="0%" stop-color="#2a4722"/>
+      <stop offset="52%" stop-color="#0d1411"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </radialGradient>
+    <pattern id="rl-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#a8ff3e" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#rl-bg)"/>
+  <rect width="800" height="500" fill="url(#rl-grid)"/>
+  <!-- Route path -->
+  <path d="M 105 390 C 210 210, 340 420, 490 220 S 660 180, 710 120" fill="none" stroke="#a8ff3e" stroke-width="3" stroke-dasharray="8 8" opacity="0.45"/>
+  <circle cx="105" cy="390" r="8" fill="#a8ff3e"/>
+  <circle cx="710" cy="120" r="10" fill="#72b7ff"/>
+  <!-- Main dashboard frame -->
+  <g transform="translate(115, 76)">
+    <rect width="570" height="348" rx="16" fill="#0d1118" fill-opacity="0.94" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <rect width="570" height="44" rx="16" fill="#131922"/>
+    <rect y="30" width="570" height="14" fill="#131922"/>
+    <circle cx="24" cy="22" r="5" fill="#ff6b6b" opacity="0.8"/>
+    <circle cx="42" cy="22" r="5" fill="#ffd166" opacity="0.8"/>
+    <circle cx="60" cy="22" r="5" fill="#a8ff3e" opacity="0.8"/>
+    <text x="86" y="27" font-family="monospace" font-size="13" fill="#aeb6c8">ridelink.dispatch / api / v1 / rides</text>
+    <!-- KPI row -->
+    <rect x="24" y="64" width="166" height="72" rx="10" fill="#141a24" stroke="#a8ff3e" stroke-opacity="0.28"/>
+    <text x="40" y="90" font-family="system-ui, sans-serif" font-size="11" fill="#9ba4b5">ACTIVE RIDES</text>
+    <text x="40" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="28" fill="#a8ff3e">42</text>
+    <rect x="202" y="64" width="166" height="72" rx="10" fill="#141a24" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="218" y="90" font-family="system-ui, sans-serif" font-size="11" fill="#9ba4b5">DRIVERS ONLINE</text>
+    <text x="218" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="28" fill="#f4f5f7">18</text>
+    <rect x="380" y="64" width="166" height="72" rx="10" fill="#141a24" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="396" y="90" font-family="system-ui, sans-serif" font-size="11" fill="#9ba4b5">AVG. DISPATCH</text>
+    <text x="396" y="122" font-family="system-ui, sans-serif" font-weight="700" font-size="28" fill="#72b7ff">1.8m</text>
+    <!-- Ride list -->
+    <rect x="24" y="154" width="330" height="168" rx="10" fill="#11161f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="40" y="180" font-family="monospace" font-size="11" fill="#7c8598">LIVE RIDE QUEUE</text>
+    <rect x="40" y="196" width="298" height="32" rx="6" fill="#18202c"/>
+    <circle cx="56" cy="212" r="4" fill="#a8ff3e"/>
+    <text x="70" y="216" font-family="monospace" font-size="11" fill="#e5e9f0">RL-204 · Malabe → Colombo</text>
+    <rect x="268" y="203" width="58" height="18" rx="9" fill="#a8ff3e" fill-opacity="0.16"/>
+    <text x="297" y="215" text-anchor="middle" font-family="monospace" font-size="9" fill="#a8ff3e">EN ROUTE</text>
+    <rect x="40" y="236" width="298" height="32" rx="6" fill="#151c26"/>
+    <circle cx="56" cy="252" r="4" fill="#72b7ff"/>
+    <text x="70" y="256" font-family="monospace" font-size="11" fill="#cfd6e3">RL-205 · Kaduwela → Fort</text>
+    <rect x="268" y="243" width="58" height="18" rx="9" fill="#72b7ff" fill-opacity="0.18"/>
+    <text x="297" y="255" text-anchor="middle" font-family="monospace" font-size="9" fill="#72b7ff">MATCHED</text>
+    <rect x="40" y="276" width="298" height="32" rx="6" fill="#151c26"/>
+    <circle cx="56" cy="292" r="4" fill="#ffd166"/>
+    <text x="70" y="296" font-family="monospace" font-size="11" fill="#cfd6e3">RL-206 · Battaramulla → SLIIT</text>
+    <rect x="268" y="283" width="58" height="18" rx="9" fill="#ffd166" fill-opacity="0.16"/>
+    <text x="297" y="295" text-anchor="middle" font-family="monospace" font-size="9" fill="#ffd166">PENDING</text>
+    <!-- Service card -->
+    <rect x="370" y="154" width="176" height="168" rx="10" fill="#11161f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="386" y="180" font-family="monospace" font-size="11" fill="#7c8598">SERVICE HEALTH</text>
+    <text x="386" y="212" font-family="monospace" font-size="11" fill="#d9e0ec">Auth Service</text>
+    <text x="530" y="212" text-anchor="end" font-family="monospace" font-size="10" fill="#a8ff3e">OK</text>
+    <rect x="386" y="220" width="144" height="5" rx="3" fill="#1d2532"/>
+    <rect x="386" y="220" width="136" height="5" rx="3" fill="#a8ff3e"/>
+    <text x="386" y="248" font-family="monospace" font-size="11" fill="#d9e0ec">Dispatch API</text>
+    <text x="530" y="248" text-anchor="end" font-family="monospace" font-size="10" fill="#a8ff3e">OK</text>
+    <rect x="386" y="256" width="144" height="5" rx="3" fill="#1d2532"/>
+    <rect x="386" y="256" width="128" height="5" rx="3" fill="#72b7ff"/>
+    <text x="386" y="284" font-family="monospace" font-size="11" fill="#d9e0ec">MongoDB Cluster</text>
+    <text x="530" y="284" text-anchor="end" font-family="monospace" font-size="10" fill="#a8ff3e">OK</text>
+    <rect x="386" y="292" width="144" height="5" rx="3" fill="#1d2532"/>
+    <rect x="386" y="292" width="140" height="5" rx="3" fill="#a8ff3e"/>
+  </g>
+</svg>
