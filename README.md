@@ -102,3 +102,4 @@ and backups. The included Compose database is intended for local development onl
 
 The Maven build copies the `frontend/` HTML, CSS, JavaScript, and assets into the
 backend's static resources so that the frontend and API share one origin.
+"# Portfolio-Web-Afkar" 
