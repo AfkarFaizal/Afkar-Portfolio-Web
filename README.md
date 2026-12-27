@@ -81,6 +81,18 @@ Other settings:
 For production, use a network-restricted MongoDB deployment, HTTPS, secret management,
 and backups. The included Compose database is intended for local development only.
 
+## Production deployment
+
+- Deploy the repository root to Railway; the root `Dockerfile` builds the Spring Boot
+  application and bundles the frontend. Expose port `8080`.
+- Configure `MONGODB_URI`, `APP_ADMIN_EMAIL`, `APP_ADMIN_PASSWORD`, `APP_ADMIN_NAME`,
+  and `COOKIE_SECURE=true` in Railway service variables. Railway supplies `PORT`.
+- Deploy `frontend/` to Vercel with the `Other` framework preset, no build command,
+  and `.` as the output directory.
+- `frontend/vercel.json` forwards `/api/*` requests to the Railway service. Update its
+  destination if the Railway public domain changes.
+- Never commit `.env` or production credentials; keep secrets in Railway variables.
+
 ## Project layout
 
 ```text
