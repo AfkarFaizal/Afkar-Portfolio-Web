@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://afkar-portfolio-web-production.up.railway.app/api/:path*"
+    }
+  ]
+}
