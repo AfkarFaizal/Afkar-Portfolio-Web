@@ -1,0 +1,8 @@
+.git
+.env
+.env.*
+cookies.txt
+.vscode
+.github
+**/target
+**/*.log
